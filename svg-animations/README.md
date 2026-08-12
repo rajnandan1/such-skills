@@ -7,19 +7,19 @@
 ### Quick install (npx)
 
 ```bash
-npx skills add rajnandan1/such-skills/ss-svg-animations
+npx skills add rajnandan1/such-skills/svg-animations
 ```
 
 ### Claude Code (CLI)
 
 ```bash
 claude plugin marketplace add rajnandan1/such-skills
-claude plugin install ss-svg-animations@such-skills
+claude plugin install svg-animations@such-skills
 ```
 
 ## Skills
 
-### ss-animate-svg
+### animate-svg
 
 Guides Claude through building animated SVGs that are correct by construction:
 

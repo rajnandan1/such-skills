@@ -8,4 +8,4 @@
 
 ## 1.1.2 and earlier
 
-- PNG-to-SVG conversion (`ss-png-to-svg`), platform-aware resizing with 60+ presets (`ss-image-resize`), lossless format conversion (`ss-format-convert`), and PostToolUse validation hooks.
+- PNG-to-SVG conversion (`png-to-svg`), platform-aware resizing with 60+ presets (`image-resize`), lossless format conversion (`format-convert`), and PostToolUse validation hooks.

@@ -1,11 +1,10 @@
 ---
-name: ss-remove-slop
+name: remove-slop
 description: >
-  Remove AI slop from prose: edit a draft into sharper, more human writing while preserving the
-  writer's personal voice; detect and name AI-slop patterns in a text without rewriting it; or
-  draft new prose that carries no AI tells. Use when the user shares a draft to make clearer,
-  more direct, more opinionated, or less AI-sounding, asks whether writing reads as AI or wants
-  it audited for slop, or wants prose written, reviewed, or humanized slop-free.
+  Remove AI slop from prose: edit drafts into sharper, more human writing preserving the
+  writer's voice, detect and name AI patterns without rewriting, or draft new prose with no
+  AI tells.
+disable-model-invocation: true
 ---
 
 # Remove slop

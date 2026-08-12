@@ -7,19 +7,19 @@
 ### Quick install (npx)
 
 ```bash
-npx skills add rajnandan1/such-skills/ss-image-manipulation
+npx skills add rajnandan1/such-skills/image-manipulation
 ```
 
 ### Claude Code (CLI)
 
 ```bash
 claude plugin marketplace add rajnandan1/such-skills
-claude plugin install ss-image-manipulation@such-skills
+claude plugin install image-manipulation@such-skills
 ```
 
 ## Skills
 
-### ss-image-resize
+### image-resize
 
 Resize and crop images to exact platform dimensions using ImageMagick's Lanczos resampling. Supports **cover-crop** (fill) and **fit** (letterbox with padding) modes.
 
@@ -27,19 +27,19 @@ In a Claude Code session just ask naturally (see [Examples](#examples)) — the 
 
 ```bash
 # Single platform
-bash skills/ss-image-resize/scripts/resize.sh hero.png --platform og-image
+bash skills/image-resize/scripts/resize.sh hero.png --platform og-image
 
 # All YouTube sizes
-bash skills/ss-image-resize/scripts/resize.sh channel-art.png --category youtube
+bash skills/image-resize/scripts/resize.sh channel-art.png --category youtube
 
 # Every platform at once
-bash skills/ss-image-resize/scripts/resize.sh brand.png --all --output ./all-sizes/
+bash skills/image-resize/scripts/resize.sh brand.png --all --output ./all-sizes/
 
 # Fit mode with black padding (ideal for screenshots)
-bash skills/ss-image-resize/scripts/resize.sh screenshot.png --platform appstore-iphone-15-pro-max --fit --pad-color 000000
+bash skills/image-resize/scripts/resize.sh screenshot.png --platform appstore-iphone-15-pro-max --fit --pad-color 000000
 
 # List all presets
-bash skills/ss-image-resize/scripts/resize.sh --list
+bash skills/image-resize/scripts/resize.sh --list
 ```
 
 **Options:**
@@ -76,9 +76,9 @@ bash skills/ss-image-resize/scripts/resize.sh --list
 | **LinkedIn** | linkedin-feed, linkedin-cover-business, linkedin-cover-personal, linkedin-stories |
 | **Facebook** | facebook-news-feed, facebook-stories, facebook-cover-photo, facebook-og |
 
-Exact pixel dimensions for every preset are in [skills/ss-image-resize/references/platforms.md](skills/ss-image-resize/references/platforms.md), or run the script with `--list`.
+Exact pixel dimensions for every preset are in [skills/image-resize/references/platforms.md](skills/image-resize/references/platforms.md), or run the script with `--list`.
 
-### ss-png-to-svg
+### png-to-svg
 
 Convert raster PNG images into smooth, clean SVG vector files. Traces bitmap images using potrace's bezier curves with multi-color support.
 
@@ -86,16 +86,16 @@ Convert raster PNG images into smooth, clean SVG vector files. Traces bitmap ima
 
 ```bash
 # Multi-color logo (default)
-bash skills/ss-png-to-svg/scripts/png2svg.sh logo.png logo.svg
+bash skills/png-to-svg/scripts/png2svg.sh logo.png logo.svg
 
 # Single-color icon
-bash skills/ss-png-to-svg/scripts/png2svg.sh icon.png icon.svg --single-color
+bash skills/png-to-svg/scripts/png2svg.sh icon.png icon.svg --single-color
 
 # Custom color override
-bash skills/ss-png-to-svg/scripts/png2svg.sh icon.png icon.svg --color "#FF5733"
+bash skills/png-to-svg/scripts/png2svg.sh icon.png icon.svg --color "#FF5733"
 
 # Adjust tracing detail
-bash skills/ss-png-to-svg/scripts/png2svg.sh detailed.png --threshold 60 --smoothness 1.0
+bash skills/png-to-svg/scripts/png2svg.sh detailed.png --threshold 60 --smoothness 1.0
 ```
 
 **Options:**
@@ -107,7 +107,7 @@ bash skills/ss-png-to-svg/scripts/png2svg.sh detailed.png --threshold 60 --smoot
 | `--threshold N` | Grayscale threshold 0-100 | 50 |
 | `--smoothness N` | Curve smoothness 0-1.334 | 1.334 |
 
-### ss-format-convert
+### format-convert
 
 Convert images between PNG, JPG, WebP, TIFF, BMP, GIF, HEIC, and AVIF. Lossless by default — quality 100 with true lossless modes for WebP and AVIF. Handles alpha-to-no-alpha conversion automatically.
 
@@ -115,25 +115,25 @@ Convert images between PNG, JPG, WebP, TIFF, BMP, GIF, HEIC, and AVIF. Lossless 
 
 ```bash
 # PNG to JPG
-bash skills/ss-format-convert/scripts/convert.sh screenshot.png --to jpg
+bash skills/format-convert/scripts/convert.sh screenshot.png --to jpg
 
 # HEIC to PNG (iPhone photos)
-bash skills/ss-format-convert/scripts/convert.sh photo.heic --to png
+bash skills/format-convert/scripts/convert.sh photo.heic --to png
 
 # PNG to WebP with custom quality
-bash skills/ss-format-convert/scripts/convert.sh banner.png --to webp --quality 90
+bash skills/format-convert/scripts/convert.sh banner.png --to webp --quality 90
 
 # Batch convert all images in a folder
-bash skills/ss-format-convert/scripts/convert.sh --batch ./images/ --to webp --output ./web-images/
+bash skills/format-convert/scripts/convert.sh --batch ./images/ --to webp --output ./web-images/
 
 # Batch convert recursively
-bash skills/ss-format-convert/scripts/convert.sh --batch ./photos/ --to jpg --recursive
+bash skills/format-convert/scripts/convert.sh --batch ./photos/ --to jpg --recursive
 
 # Transparent PNG to JPG with black background
-bash skills/ss-format-convert/scripts/convert.sh logo.png --to jpg --bg-color 000000
+bash skills/format-convert/scripts/convert.sh logo.png --to jpg --bg-color 000000
 
 # List supported formats
-bash skills/ss-format-convert/scripts/convert.sh --formats
+bash skills/format-convert/scripts/convert.sh --formats
 ```
 
 **Options:**

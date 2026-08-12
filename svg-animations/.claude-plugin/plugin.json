@@ -1,6 +1,6 @@
 {
     "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-    "name": "ss-svg-animations",
+    "name": "svg-animations",
     "version": "1.0.0",
     "description": "Hand-crafted, dependency-free SVG animation: self-drawing paths, loading spinners, morphing shapes, motion paths, animated gradients, and complex layered scenes with particles and parallax — with the right technique (CSS vs SMIL) chosen for where the SVG will live (inline, <img>, CSS background, GitHub README).",
     "author": {
