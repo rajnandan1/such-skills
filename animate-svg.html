@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>animate-svg — Such Skills</title>
+<meta name="description" content="Hand-crafted, dependency-free SVG animation: self-drawing paths, spinners, morphs, motion paths, layered scenes. Part of the rajnandan1 Claude Code plugin." />
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Martian+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site-head">
+<a href="/" class="head-logo" aria-label="Such Skills, home">
+<svg class="mark" viewBox="0 0 688 730" width="22" height="23" fill="currentColor" aria-hidden="true">
+<path d="M234.589 400.451L180.309 346.156L509.861 16.5101H618.431L234.589 400.451Z"/>
+<path d="M508.411 317.549L124.569 701.49H233.139L562.691 371.844L508.411 317.549Z"/>
+<path d="M255.18 421.047L509.861 166.3H618.431L309.469 475.35L255.18 421.047Z"/>
+<path d="M433.531 242.65L124.569 551.7H233.139L487.82 296.953L433.531 242.65Z"/>
+<path d="M330.06 495.946L509.861 316.099H618.431L384.34 550.24L330.06 495.946Z"/>
+<path d="M358.66 167.76L124.569 401.901H233.139L412.94 222.054L358.66 167.76Z"/>
+</svg>
+such-skills
+</a>
+<nav aria-label="Main navigation">
+<a href="/#registry">Registry</a>
+<a href="/#use">Use</a>
+<a href="/#update">Update</a>
+</nav>
+<a href="https://github.com/rajnandan1/such-skills" target="_blank" rel="noopener noreferrer" class="head-gh sticker">GitHub</a>
+</header>
+
+<main id="main">
+<section class="sp sp-hero" aria-labelledby="skill-title">
+<p class="sp-crumb in in-1"><a href="/">such-skills</a><span class="sep" aria-hidden="true">/</span>rajnandan1<span class="sep" aria-hidden="true">/</span>animate-svg</p>
+<h1 id="skill-title" class="in in-1">animate-svg</h1>
+<p class="hero-sub in in-2">Hand-crafted SVG animation with zero dependencies. From a checkmark that draws itself to layered scenes with particles and parallax, in whichever technique survives where the file will live.</p>
+<div class="term hero-term in in-3">
+<div class="cmd" role="button" tabindex="0" aria-label="Copy: /rajnandan1:animate-svg a checkmark that draws itself">
+<span class="prompt" aria-hidden="true">&gt;</span>
+<span class="cmd-text">/rajnandan1:animate-svg a checkmark that draws itself</span>
+<span class="copy-hint" aria-hidden="true">copy</span>
+</div>
+</div>
+<p class="hero-note in in-4">Describe the motion; get a single self-contained file.</p>
+</section>
+
+<section class="sp" aria-labelledby="demo-title">
+<h2 id="demo-title">Like this</h2>
+<p class="section-sub">The such-skills mark, drawing itself. Made the way the skill makes everything: one file, no libraries.</p>
+<div class="sp-demo">
+<svg id="demoMark" class="draw go" viewBox="0 0 688 730" role="img" aria-label="The such-skills doge mark drawing itself in six strokes">
+<path d="M234.589 400.451L180.309 346.156L509.861 16.5101H618.431L234.589 400.451Z" pathLength="1" style="--i:0"/>
+<path d="M508.411 317.549L124.569 701.49H233.139L562.691 371.844L508.411 317.549Z" pathLength="1" style="--i:1"/>
+<path d="M255.18 421.047L509.861 166.3H618.431L309.469 475.35L255.18 421.047Z" pathLength="1" style="--i:2"/>
+<path d="M433.531 242.65L124.569 551.7H233.139L487.82 296.953L433.531 242.65Z" pathLength="1" style="--i:3"/>
+<path d="M330.06 495.946L509.861 316.099H618.431L384.34 550.24L330.06 495.946Z" pathLength="1" style="--i:4"/>
+<path d="M358.66 167.76L124.569 401.901H233.139L412.94 222.054L358.66 167.76Z" pathLength="1" style="--i:5"/>
+</svg>
+<button type="button" id="replayBtn" class="sticker sticker-btn">Draw it again</button>
+</div>
+</section>
+
+<section class="sp" aria-labelledby="tech-title">
+<h2 id="tech-title">The right technique for the destination</h2>
+<p class="section-sub">Where the SVG will live decides what can run. The skill picks accordingly instead of shipping something that dies in a README.</p>
+<div class="table-scroll">
+<table class="sp-table">
+<thead><tr><th scope="col">Where it lives</th><th scope="col">What it uses</th></tr></thead>
+<tbody>
+<tr><td>Inline in HTML or JSX</td><td>CSS keyframes; JavaScript only when state demands it.</td></tr>
+<tr><td>&lt;img&gt;, CSS background, favicon, GitHub README</td><td>CSS inside the file for simple loops; SMIL for chained, timed sequences. No JS runs there.</td></tr>
+<tr><td>Needs hover or click</td><td>Inline SVG with CSS <code>:hover</code> or SMIL <code>begin="click"</code>.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="sp" aria-labelledby="range-title">
+<h2 id="range-title">What it makes</h2>
+<p class="sp-prose">Self-drawing paths and signatures, loading spinners, morphing shapes, motion along a path, animated gradients, waves and pulses, animated logos and badges — up to layered scenes with choreographed build-ins, particle fields, and parallax. Reduced motion is honored in every file it ships.</p>
+</section>
+
+<section class="sp" aria-labelledby="use-title">
+<h2 id="use-title">Use</h2>
+<div class="term use-term">
+<p class="term-line"><span class="term-comment"># the classic</span></p>
+<p class="term-line">/rajnandan1:animate-svg a checkmark that draws itself</p>
+<p class="term-line"><span class="term-comment"># for a README</span></p>
+<p class="term-line">animate my logo.svg so it works on GitHub</p>
+<p class="term-line"><span class="term-comment"># something bigger</span></p>
+<p class="term-line">a night-sky hero scene with drifting particles</p>
+</div>
+</section>
+
+<section class="sp" aria-labelledby="install-title">
+<h2 id="install-title">Install</h2>
+<p class="section-sub">One plugin carries all seven skills. Two commands and this one is ready.</p>
+<div class="term install-term">
+<div class="cmd" role="button" tabindex="0" aria-label="Copy: claude plugin marketplace add rajnandan1/such-skills">
+<span class="prompt" aria-hidden="true">$</span>
+<span class="cmd-text">claude plugin marketplace add rajnandan1/such-skills</span>
+<span class="copy-hint" aria-hidden="true">copy</span>
+</div>
+<div class="cmd" role="button" tabindex="0" aria-label="Copy: claude plugin install rajnandan1@such-skills">
+<span class="prompt" aria-hidden="true">$</span>
+<span class="cmd-text">claude plugin install rajnandan1@such-skills</span>
+<span class="copy-hint" aria-hidden="true">copy</span>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<p>MIT ©&nbsp;2025&ndash;2026 <a href="https://rajnandan.com" target="_blank" rel="noopener noreferrer">Raj Nandan Sharma</a></p>
+<p>Built for <a href="https://github.com/rajnandan1/such-skills" target="_blank" rel="noopener noreferrer">Claude Code</a></p>
+</footer>
+
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite">Copied</div>
+<script src="script.js"></script>
+<script>
+(function () {
+    var mark = document.getElementById('demoMark');
+    var btn = document.getElementById('replayBtn');
+    if (!mark || !btn) return;
+    btn.addEventListener('click', function () {
+        mark.classList.remove('go');
+        void mark.getBoundingClientRect();
+        mark.classList.add('go');
+    });
+})();
+</script>
+</body>
+</html>

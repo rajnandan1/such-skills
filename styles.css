@@ -493,10 +493,189 @@ footer a {
     }
 }
 @media (max-width: 480px) {
-    .site-head nav a:not([href="#update"]) {
+    .site-head nav a:not([href$="#update"]) {
         display: none;
     }
 }
 .mt-4 {
     margin-top: 1rem;
+}
+
+/* ---- SKILL PAGES ---- */
+.sp {
+    max-width: 1060px;
+    margin: 0 auto;
+}
+.sp-hero {
+    padding-bottom: clamp(32px, 5vh, 56px);
+}
+.sp-crumb {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+.sp-crumb a {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+.sp-crumb .sep {
+    color: var(--ink-dim);
+    margin: 0 6px;
+    user-select: none;
+}
+.sp-hero h1 {
+    font-size: clamp(2.4rem, 9vw, 5.2rem);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-wrap: balance;
+}
+.sp-hero .hero-sub {
+    margin-bottom: 30px;
+}
+.sp h2 {
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+}
+.table-scroll {
+    overflow-x: auto;
+    background: var(--milk);
+    border: var(--border-w) solid var(--ink);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+.sp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    min-width: 480px;
+}
+.sp-table th {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-align: left;
+    text-transform: uppercase;
+    padding: 16px 20px 12px;
+    border-bottom: var(--border-w) solid var(--ink);
+}
+.sp-table td {
+    padding: 14px 20px;
+    font-weight: 500;
+    vertical-align: top;
+}
+.sp-table tr + tr td {
+    border-top: 1px dashed var(--ink-dim);
+}
+.sp-table td:first-child {
+    font-weight: 700;
+}
+.sp-src {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--ink-dim);
+    margin-top: 6px;
+}
+.sp-prose {
+    max-width: 62ch;
+    font-weight: 500;
+    text-wrap: pretty;
+}
+.sp-prose + .sp-prose {
+    margin-top: 14px;
+}
+.skill-list-page li {
+    grid-template-columns: minmax(170px, 250px) 1fr;
+}
+.sp-prose code,
+.skill-list-page code {
+    font-family: var(--font-mono);
+    font-size: 0.8em;
+    font-weight: 700;
+    background: var(--amber);
+    padding: 1px 6px;
+    border-radius: 5px;
+}
+.skill-list-page > li > code {
+    align-self: start;
+    justify-self: start;
+}
+.sp-demo {
+    display: grid;
+    place-items: center;
+    gap: 24px;
+    padding: clamp(28px, 5vw, 56px);
+    background: var(--milk);
+    border: var(--border-w) solid var(--ink);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+.sp-demo svg {
+    width: clamp(150px, 28vw, 260px);
+    height: auto;
+    color: var(--ink);
+}
+.sp-demo .draw path {
+    fill: currentColor;
+}
+@media (prefers-reduced-motion: no-preference) {
+    .sp-demo .draw.go path {
+        fill: var(--orange);
+        fill-opacity: 0;
+        stroke: var(--ink);
+        stroke-width: 5;
+        stroke-dasharray: 1;
+        stroke-dashoffset: 1;
+        animation:
+            sp-draw 1.1s var(--ease-quint) forwards,
+            sp-fill 0.7s ease-out forwards;
+        animation-delay:
+            calc(var(--i) * 0.12s),
+            calc(0.9s + var(--i) * 0.12s);
+    }
+    @keyframes sp-draw {
+        to {
+            stroke-dashoffset: 0;
+        }
+    }
+    @keyframes sp-fill {
+        to {
+            fill-opacity: 1;
+        }
+    }
+}
+.sticker-btn {
+    cursor: pointer;
+    font-family: var(--font-display);
+    background: var(--ink);
+    color: var(--milk);
+}
+.skill-list a.skill-link {
+    text-decoration: none;
+}
+.skill-list a.skill-link code {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    transition:
+        background-color 0.15s var(--ease-quint),
+        color 0.15s var(--ease-quint);
+    border-radius: 5px;
+    padding: 1px 4px;
+    margin-left: -4px;
+}
+.skill-list a.skill-link:hover code,
+.skill-list a.skill-link:focus-visible code {
+    background: var(--ink);
+    color: var(--milk);
+}
+@media (max-width: 760px) {
+    .sp-table {
+        font-size: 0.88rem;
+    }
+    .sp-table th,
+    .sp-table td {
+        padding: 12px 14px;
+    }
 }

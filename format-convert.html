@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>format-convert — Such Skills</title>
+<meta name="description" content="Lossless image conversion between PNG, JPG, WebP, TIFF, BMP, GIF, HEIC, and AVIF. Part of the rajnandan1 Claude Code plugin." />
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Martian+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site-head">
+<a href="/" class="head-logo" aria-label="Such Skills, home">
+<svg class="mark" viewBox="0 0 688 730" width="22" height="23" fill="currentColor" aria-hidden="true">
+<path d="M234.589 400.451L180.309 346.156L509.861 16.5101H618.431L234.589 400.451Z"/>
+<path d="M508.411 317.549L124.569 701.49H233.139L562.691 371.844L508.411 317.549Z"/>
+<path d="M255.18 421.047L509.861 166.3H618.431L309.469 475.35L255.18 421.047Z"/>
+<path d="M433.531 242.65L124.569 551.7H233.139L487.82 296.953L433.531 242.65Z"/>
+<path d="M330.06 495.946L509.861 316.099H618.431L384.34 550.24L330.06 495.946Z"/>
+<path d="M358.66 167.76L124.569 401.901H233.139L412.94 222.054L358.66 167.76Z"/>
+</svg>
+such-skills
+</a>
+<nav aria-label="Main navigation">
+<a href="/#registry">Registry</a>
+<a href="/#use">Use</a>
+<a href="/#update">Update</a>
+</nav>
+<a href="https://github.com/rajnandan1/such-skills" target="_blank" rel="noopener noreferrer" class="head-gh sticker">GitHub</a>
+</header>
+
+<main id="main">
+<section class="sp sp-hero" aria-labelledby="skill-title">
+<p class="sp-crumb in in-1"><a href="/">such-skills</a><span class="sep" aria-hidden="true">/</span>rajnandan1<span class="sep" aria-hidden="true">/</span>format-convert</p>
+<h1 id="skill-title" class="in in-1">format-convert</h1>
+<p class="hero-sub in in-2">Convert images between eight formats, lossless by default. HEIC photos to JPG, everything to WebP for the web, alpha handled without surprises.</p>
+<div class="term hero-term in in-3">
+<div class="cmd" role="button" tabindex="0" aria-label="Copy: /rajnandan1:format-convert photo.heic png">
+<span class="prompt" aria-hidden="true">&gt;</span>
+<span class="cmd-text">/rajnandan1:format-convert photo.heic png</span>
+<span class="copy-hint" aria-hidden="true">copy</span>
+</div>
+</div>
+<p class="hero-note in in-4">From and to any of: PNG, JPG, WebP, TIFF, BMP, GIF, HEIC, AVIF.</p>
+</section>
+
+<section class="sp" aria-labelledby="how-title">
+<h2 id="how-title">What you get</h2>
+<ul class="skill-list skill-list-page">
+<li>
+<code>Lossless first</code>
+<span>Maximum quality and original dimensions preserved by default. Compression only when you ask for it.</span>
+</li>
+<li>
+<code>Alpha handled</code>
+<span>Transparency survives where the target supports it; where it doesn't (JPG, BMP), the image is composited against a background color you control instead of turning black.</span>
+</li>
+<li>
+<code>Batch &amp; recursive</code>
+<span>Whole directories in one ask, with optional recursion into subfolders.</span>
+</li>
+<li>
+<code>Validated output</code>
+<span>A PostToolUse hook checks every conversion result. No silently corrupt files.</span>
+</li>
+</ul>
+</section>
+
+<section class="sp" aria-labelledby="use-title">
+<h2 id="use-title">Use</h2>
+<div class="term use-term">
+<p class="term-line"><span class="term-comment"># one file</span></p>
+<p class="term-line">/rajnandan1:format-convert photo.heic png</p>
+<p class="term-line"><span class="term-comment"># whole folder for the web</span></p>
+<p class="term-line">convert everything in ./shots to webp</p>
+<p class="term-line"><span class="term-comment"># flatten transparency</span></p>
+<p class="term-line">make a jpg of badge.png on a white background</p>
+</div>
+</section>
+
+<section class="sp" aria-labelledby="install-title">
+<h2 id="install-title">Install</h2>
+<p class="section-sub">One plugin carries all seven skills. Two commands and this one is ready.</p>
+<div class="term install-term">
+<div class="cmd" role="button" tabindex="0" aria-label="Copy: claude plugin marketplace add rajnandan1/such-skills">
+<span class="prompt" aria-hidden="true">$</span>
+<span class="cmd-text">claude plugin marketplace add rajnandan1/such-skills</span>
+<span class="copy-hint" aria-hidden="true">copy</span>
+</div>
+<div class="cmd" role="button" tabindex="0" aria-label="Copy: claude plugin install rajnandan1@such-skills">
+<span class="prompt" aria-hidden="true">$</span>
+<span class="cmd-text">claude plugin install rajnandan1@such-skills</span>
+<span class="copy-hint" aria-hidden="true">copy</span>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<p>MIT ©&nbsp;2025&ndash;2026 <a href="https://rajnandan.com" target="_blank" rel="noopener noreferrer">Raj Nandan Sharma</a></p>
+<p>Built for <a href="https://github.com/rajnandan1/such-skills" target="_blank" rel="noopener noreferrer">Claude Code</a></p>
+</footer>
+
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite">Copied</div>
+<script src="script.js"></script>
+</body>
+</html>

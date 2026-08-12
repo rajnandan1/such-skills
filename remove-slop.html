@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>remove-slop — Such Skills</title>
+<meta name="description" content="Remove AI slop from prose, always on: voice-preserving edits, detect-without-rewriting audits, zero-tolerance drafting. 30+ patterns caught. Part of the rajnandan1 Claude Code plugin." />
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Martian+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site-head">
+<a href="/" class="head-logo" aria-label="Such Skills, home">
+<svg class="mark" viewBox="0 0 688 730" width="22" height="23" fill="currentColor" aria-hidden="true">
+<path d="M234.589 400.451L180.309 346.156L509.861 16.5101H618.431L234.589 400.451Z"/>
+<path d="M508.411 317.549L124.569 701.49H233.139L562.691 371.844L508.411 317.549Z"/>
+<path d="M255.18 421.047L509.861 166.3H618.431L309.469 475.35L255.18 421.047Z"/>
+<path d="M433.531 242.65L124.569 551.7H233.139L487.82 296.953L433.531 242.65Z"/>
+<path d="M330.06 495.946L509.861 316.099H618.431L384.34 550.24L330.06 495.946Z"/>
+<path d="M358.66 167.76L124.569 401.901H233.139L412.94 222.054L358.66 167.76Z"/>
+</svg>
+such-skills
+</a>
+<nav aria-label="Main navigation">
+<a href="/#registry">Registry</a>
+<a href="/#use">Use</a>
+<a href="/#update">Update</a>
+</nav>
+<a href="https://github.com/rajnandan1/such-skills" target="_blank" rel="noopener noreferrer" class="head-gh sticker">GitHub</a>
+</header>
+
+<main id="main">
+<section class="sp sp-hero" aria-labelledby="skill-title">
+<p class="sp-crumb in in-1"><a href="/">such-skills</a><span class="sep" aria-hidden="true">/</span>rajnandan1<span class="sep" aria-hidden="true">/</span>remove-slop</p>
+<h1 id="skill-title" class="in in-1">remove-slop</h1>
+<p class="hero-sub in in-2">Slop-free prose, always on. Edit drafts without flattening the writer's voice, name the slop in a text without rewriting it, or draft new prose with no AI tells.</p>
+<div class="term hero-term in in-3">
+<div class="cmd" role="button" tabindex="0" aria-label="Copy: /rajnandan1:remove-slop">
+<span class="prompt" aria-hidden="true">&gt;</span>
+<span class="cmd-text">/rajnandan1:remove-slop</span>
+<span class="copy-hint" aria-hidden="true">copy</span>
+</div>
+</div>
+<p class="hero-note in in-4">Always on after install; the Draft rules govern everything Claude writes. The command runs an explicit edit or audit.</p>
+</section>
+
+<section class="sp" aria-labelledby="jobs-title">
+<h2 id="jobs-title">One skill, three jobs</h2>
+<ul class="skill-list skill-list-page">
+<li>
+<code>Edit</code>
+<span>The default when you share a draft. Makes the minimum effective edit: fixes slop, errors, and unclear passages while preserving your vocabulary, cadence, edge, and structure. Returns the draft plus a What changed section.</span>
+</li>
+<li>
+<code>Detect</code>
+<span>Audits without rewriting. Names each pattern found, quotes the line, gives the fix in a few words. Evidence you can check, not a guess about AI authorship.</span>
+</li>
+<li>
+<code>Draft</code>
+<span>Zero tolerance when Claude writes fresh prose: no adverbs, no em dashes, no filler, no formulaic structures.</span>
+</li>
+</ul>
+</section>
+
+<section class="sp" aria-labelledby="catalog-title">
+<h2 id="catalog-title">What it catches</h2>
+<p class="section-sub">Thirty-plus patterns. The twenty most common, with what they smell like:</p>
+<div class="table-scroll">
+<table class="sp-table">
+<thead><tr><th scope="col">Pattern</th><th scope="col">Smells like</th></tr></thead>
+<tbody>
+<tr><td>Binary contrasts</td><td>&ldquo;It's not X. It's Y.&rdquo;</td></tr>
+<tr><td>Throat-clearing openers</td><td>&ldquo;Here's the thing...&rdquo;</td></tr>
+<tr><td>Faux-insight setups</td><td>&ldquo;What nobody tells you...&rdquo;</td></tr>
+<tr><td>Colon reveals</td><td>&ldquo;The best part: it learns.&rdquo;</td></tr>
+<tr><td>Superficial analysis</td><td>&ldquo;...highlighting the team's commitment&rdquo;</td></tr>
+<tr><td>Importance puffery</td><td>&ldquo;marks a pivotal moment&rdquo;</td></tr>
+<tr><td>Weasel attribution</td><td>&ldquo;experts agree,&rdquo; &ldquo;studies show&rdquo;</td></tr>
+<tr><td>Fake-strong verbs</td><td>&ldquo;serves as a centralized hub&rdquo;</td></tr>
+<tr><td>False agency</td><td>&ldquo;the decision emerges,&rdquo; &ldquo;the culture shifts&rdquo;</td></tr>
+<tr><td>Narrator-from-a-distance</td><td>&ldquo;Nobody designed this.&rdquo;</td></tr>
+<tr><td>Synonym cycling</td><td>the agent, then the assistant, then the tool</td></tr>
+<tr><td>Negative listing</td><td>&ldquo;Not a X. Not a Y. A Z.&rdquo;</td></tr>
+<tr><td>Dramatic fragmentation</td><td>&ldquo;That's it. That's the whole thing.&rdquo;</td></tr>
+<tr><td>Rhetorical setups</td><td>&ldquo;What if I told you...&rdquo;</td></tr>
+<tr><td>Fake-profound kickers</td><td>the mic-drop closing metaphor</td></tr>
+<tr><td>Summary-recap endings</td><td>&ldquo;In conclusion...&rdquo;</td></tr>
+<tr><td>Vague declaratives</td><td>&ldquo;The implications are significant.&rdquo;</td></tr>
+<tr><td>Business jargon</td><td>&ldquo;lean into,&rdquo; &ldquo;double down,&rdquo; &ldquo;deep dive&rdquo;</td></tr>
+<tr><td>Rhythm slop</td><td>metronomic sentences, em-dash clusters, staccato fragments</td></tr>
+<tr><td>Formatting slop</td><td>emoji headings, decorative bold, bullets-as-prose</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="sp" aria-labelledby="mode-title">
+<h2 id="mode-title">Always-on mode</h2>
+<p class="section-sub">A SessionStart hook injects the catalog into every session. It scopes itself: Draft rules apply to prose Claude writes; Edit and Detect wait for you to share a draft.</p>
+<ul class="skill-list skill-list-page">
+<li>
+<code>stop slop mode</code>
+<span>Pauses the mode for the session. &ldquo;normal mode&rdquo; stops every such-skills mode at once.</span>
+</li>
+<li>
+<code>~/.claude/.no-slop-off</code>
+<span>Create this file to turn always-on off for good; delete it to turn it back on. Respects <code>$CLAUDE_CONFIG_DIR</code>.</span>
+</li>
+<li>
+<code>[NO SLOP]</code>
+<span>An amber statusline badge ships with the plugin; it prints while the mode is active and nothing when opted out.</span>
+</li>
+</ul>
+</section>
+
+<section class="sp" aria-labelledby="use-title">
+<h2 id="use-title">Use</h2>
+<div class="term use-term">
+<p class="term-line"><span class="term-comment"># audit without rewriting</span></p>
+<p class="term-line">/rajnandan1:remove-slop is this press release AI slop?</p>
+<p class="term-line"><span class="term-comment"># edit, keep the voice</span></p>
+<p class="term-line">edit this draft, it sounds too AI</p>
+<p class="term-line"><span class="term-comment"># fresh prose, no tells</span></p>
+<p class="term-line">write the announcement, no AI tells</p>
+</div>
+</section>
+
+<section class="sp" aria-labelledby="credits-title">
+<h2 id="credits-title">Credits</h2>
+<p class="sp-prose">Merges two MIT-licensed skills: <a href="https://github.com/petergyang/no-ai-slop" target="_blank" rel="noopener noreferrer">no-ai-slop</a> by Peter Yang (the voice-preserving editor and self-eval) and <a href="https://github.com/hvpandya/stop-slop" target="_blank" rel="noopener noreferrer">stop-slop</a> by Hardik Pandya (the phrase and structure catalogs).</p>
+</section>
+
+<section class="sp" aria-labelledby="install-title">
+<h2 id="install-title">Install</h2>
+<p class="section-sub">One plugin carries all seven skills. Two commands and this one is ready.</p>
+<div class="term install-term">
+<div class="cmd" role="button" tabindex="0" aria-label="Copy: claude plugin marketplace add rajnandan1/such-skills">
+<span class="prompt" aria-hidden="true">$</span>
+<span class="cmd-text">claude plugin marketplace add rajnandan1/such-skills</span>
+<span class="copy-hint" aria-hidden="true">copy</span>
+</div>
+<div class="cmd" role="button" tabindex="0" aria-label="Copy: claude plugin install rajnandan1@such-skills">
+<span class="prompt" aria-hidden="true">$</span>
+<span class="cmd-text">claude plugin install rajnandan1@such-skills</span>
+<span class="copy-hint" aria-hidden="true">copy</span>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<p>MIT ©&nbsp;2025&ndash;2026 <a href="https://rajnandan.com" target="_blank" rel="noopener noreferrer">Raj Nandan Sharma</a></p>
+<p>Built for <a href="https://github.com/rajnandan1/such-skills" target="_blank" rel="noopener noreferrer">Claude Code</a></p>
+</footer>
+
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite">Copied</div>
+<script src="script.js"></script>
+</body>
+</html>
