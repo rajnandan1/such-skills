@@ -1,0 +1,3 @@
+interface:
+  display_name: "Animate SVG"
+  short_description: "Hand-crafted, dependency-free SVG animation"

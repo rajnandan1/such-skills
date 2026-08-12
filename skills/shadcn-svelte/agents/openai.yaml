@@ -1,0 +1,3 @@
+interface:
+  display_name: "shadcn-svelte"
+  short_description: "shadcn-svelte components in SvelteKit"

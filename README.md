@@ -1,97 +1,110 @@
 # Such Skills
 
-> A [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces) with plugins for image manipulation, Svelte development, slop-free writing, and more.
+> One Claude Code plugin, seven skills: Unix-school code shape, slop-free prose, image tools, SVG animation, and shadcn-svelte. Built and used daily by [Raj Nandan Sharma](https://rajnandan.com).
 
 ## Installation
 
-### Quick install (npx)
+### Claude Code
 
 ```bash
-npx skills add rajnandan1/such-skills/image-manipulation
-npx skills add rajnandan1/such-skills/svelte-coding
-npx skills add rajnandan1/such-skills/svg-animations
-npx skills add rajnandan1/such-skills/no-slop
-```
-
-### Claude Code (CLI)
-
-```bash
-# Step 1: Add the marketplace
 claude plugin marketplace add rajnandan1/such-skills
-
-# Step 2: Install plugins
-claude plugin install image-manipulation@such-skills
-claude plugin install svelte-coding@such-skills
-claude plugin install svg-animations@such-skills
-claude plugin install no-slop@such-skills
+claude plugin install rajnandan1@such-skills
 ```
 
-## Update to latest version
+Installs the whole set as a managed bundle that updates when the version bumps.
+
+### Codex and other agents
+
+```bash
+npx skills add rajnandan1/such-skills
+```
+
+Copies the skills you pick into your project as ordinary files you own. Pull later changes with `npx skills update`.
+
+## Update
 
 ```bash
 claude plugin marketplace update such-skills
-claude plugin update image-manipulation@such-skills
-claude plugin update svelte-coding@such-skills
-claude plugin update svg-animations@such-skills
-claude plugin update no-slop@such-skills
+claude plugin update rajnandan1@such-skills
 ```
 
-## Plugins
+## Skills
 
-| Plugin                                        | Skills | Description                                                                                   |
-| --------------------------------------------- | ------ | --------------------------------------------------------------------------------------------- |
-| [**image-manipulation**](image-manipulation/) | `png-to-svg`, `image-resize`, `format-convert` | PNG-to-SVG conversion, platform-aware image resizing (60+ presets), lossless format conversion (PNG, JPG, WebP, TIFF, BMP, GIF, HEIC, AVIF), plus PostToolUse hooks that validate every resize and conversion |
-| [**svelte-coding**](svelte-coding/) | `shadcn-svelte` | shadcn-svelte component detection and documentation for building accessible UIs in SvelteKit projects |
-| [**svg-animations**](svg-animations/) | `animate-svg` | Hand-crafted, dependency-free SVG animation — self-drawing paths, spinners, morphing, motion paths, complex layered scenes with particles and parallax — with the right technique (CSS vs SMIL) for where the SVG will live |
-| [**no-slop**](no-slop/) | `remove-slop` | Remove AI slop from prose — voice-preserving draft editing, detect-without-rewriting audits, and zero-tolerance fresh drafting, catching 30+ patterns from binary contrasts and colon reveals to false agency and fake-profound kickers — plus an always-on SessionStart hook that applies the rules to every session automatically |
+| Skill | Invoke | What it does |
+| ----- | ------ | ------------ |
+| **kenthompson** | `/rajnandan1:kenthompson` | Unix-school code shape, always on: six tripwires that fire on recognizable mid-coding moments, each citing its primary source |
+| **remove-slop** | `/rajnandan1:remove-slop` | Slop-free prose, always on: voice-preserving edits, detect-without-rewriting audits, zero-tolerance drafting, 30+ patterns caught |
+| **image-resize** | `/rajnandan1:image-resize` | Resize and crop to exact dimensions for 60+ platform presets, YouTube to Play Store |
+| **png-to-svg** | `/rajnandan1:png-to-svg` | Trace bitmaps into smooth SVG with potrace, one color layer at a time |
+| **format-convert** | `/rajnandan1:format-convert` | Lossless conversion between PNG, JPG, WebP, TIFF, BMP, GIF, HEIC, and AVIF |
+| **shadcn-svelte** | `/rajnandan1:shadcn-svelte` | shadcn-svelte component detection and documentation for SvelteKit projects |
+| **animate-svg** | `/rajnandan1:animate-svg` | Hand-crafted, dependency-free SVG animation, from self-drawing paths to layered scenes |
 
-Once installed, Claude invokes the skills automatically when relevant, or you can call one directly, e.g. `/image-manipulation:image-resize`. Each plugin's README documents its skills, options, and example prompts; changes are tracked in each plugin's `CHANGELOG.md`.
+Claude invokes the five tool skills when relevant. The two always-on skills need no invocation at all.
+
+## Always-on modes
+
+Two skills ship as `SessionStart` modes, active in every session with zero setup. Two `PostToolUse` hooks also validate every image resize and conversion output.
+
+- **kenthompson** governs the shape of code Claude writes. Off for a session: say `stop kenthompson` (or `normal mode`). Off for good: `touch ~/.claude/.kenthompson-off`.
+- **remove-slop** applies the slop catalog to all prose Claude writes. Off for a session: say `stop slop mode`. Off for good: `touch ~/.claude/.no-slop-off`.
+
+Both respect `$CLAUDE_CONFIG_DIR`; delete the off-file to turn a mode back on. The skills still work by hand while always-on is off.
+
+## Statusline badges
+
+`hooks/kenthompson-statusline.sh` prints a phosphor-green `[KEN]` and `hooks/no-slop-statusline.sh` an amber `[NO SLOP]` while their mode is active, and nothing when opted out. Claude Code has a single user-owned `statusLine` setting, so wire them in yourself (or ask Claude to):
+
+```bash
+# ~/.claude/settings.json
+{ "statusLine": { "type": "command", "command": "bash ~/.claude/statusline-command.sh" } }
+```
+
+```bash
+# ~/.claude/statusline-command.sh
+#!/bin/bash
+cat >/dev/null   # drain the stdin JSON Claude Code pipes in
+hooks="$HOME/.claude/plugins/marketplaces/such-skills/hooks"
+printf '%s %s' "$(sh "$hooks/no-slop-statusline.sh" 2>/dev/null)" "$(sh "$hooks/kenthompson-statusline.sh" 2>/dev/null)"
+```
+
+## Running kenthompson with ponytail
+
+kenthompson composes with [ponytail](https://github.com/DietrichGebert/ponytail), and the two never argue: ponytail governs how much code exists, kenthompson governs the shape of what survives. Run both and ponytail asks "how little?" while kenthompson asks "what shape?".
+
+kenthompson quotes only verified material: Thompson's chapter in *Coders at Work* (2009), the *IEEE Computer* interview (May 1999), and the 1974 CACM paper with Ritchie. "When in doubt, use brute force" is attributed via Bentley's 1985 CACM column, and the do-one-thing-well doctrine is credited to Doug McIlroy. This plugin is not affiliated with or endorsed by Ken Thompson; it channels documented philosophy and never speaks as him.
 
 ## Repository structure
 
 ```text
 such-skills/
 ├── .claude-plugin/
-│   └── marketplace.json        # Marketplace catalog
-├── image-manipulation/         # image-manipulation plugin
-│   ├── .claude-plugin/plugin.json
-│   ├── skills/                 # png-to-svg, image-resize, format-convert
-│   └── hooks/                  # Output-validation hooks
-├── svelte-coding/              # svelte-coding plugin
-│   ├── .claude-plugin/plugin.json
-│   └── skills/                 # shadcn-svelte
-├── svg-animations/             # svg-animations plugin
-│   ├── .claude-plugin/plugin.json
-│   └── skills/                 # animate-svg (+ bundled references)
-└── no-slop/                    # no-slop plugin
-    ├── .claude-plugin/plugin.json
-    ├── skills/                 # remove-slop (+ bundled references)
-    └── hooks/                  # Always-on SessionStart injection
+│   ├── plugin.json         # the rajnandan1 plugin
+│   └── marketplace.json    # the such-skills marketplace (single entry, source "./")
+├── skills/                 # seven skills, one dir each, agents/openai.yaml sidecars for Codex
+└── hooks/                  # hooks.json, two always-on injectors, two statusline badges, two image validators
 ```
 
 ## Development
 
-Test a plugin locally without installing it:
+Run the repo as a local plugin without installing:
 
 ```bash
-claude --plugin-dir ./image-manipulation
+claude --plugin-dir .
 ```
 
-Validate the marketplace and plugins before pushing:
+Validate before pushing:
 
 ```bash
 claude plugin validate . --strict
-claude plugin validate ./image-manipulation --strict
-claude plugin validate ./svelte-coding --strict
-claude plugin validate ./svg-animations --strict
-claude plugin validate ./no-slop --strict
+claude plugin validate .claude-plugin/plugin.json --strict
 ```
 
-Plugins use explicit semantic versions, so bump `version` in the plugin's `.claude-plugin/plugin.json` (and note the change in its `CHANGELOG.md`) whenever you want installed users to receive an update.
+The plugin uses an explicit semantic version: bump `version` in `.claude-plugin/plugin.json` and add a `CHANGELOG.md` entry whenever installed users should receive an update.
 
-## About
+## Credits
 
-Built by [Raj Nandan Sharma](https://rajnandan.com).
+remove-slop merges two MIT-licensed skills: [no-ai-slop](https://github.com/petergyang/no-ai-slop) by [Peter Yang](https://behindthecraft.com) and [stop-slop](https://github.com/hvpandya/stop-slop) by [Hardik Pandya](https://hvpandya.com).
 
 ## License
 

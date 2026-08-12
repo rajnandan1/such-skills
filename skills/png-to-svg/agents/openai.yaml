@@ -1,0 +1,3 @@
+interface:
+  display_name: "PNG to SVG"
+  short_description: "Bitmap-to-vector tracing with potrace"
