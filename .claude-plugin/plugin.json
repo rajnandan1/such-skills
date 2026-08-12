@@ -1,0 +1,25 @@
+{
+    "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+    "name": "rajnandan1",
+    "version": "1.0.0",
+    "description": "Raj's skills, one plugin: kenthompson (Unix-school code shape, always on), remove-slop (AI-tell-free prose, always on), image-resize, png-to-svg, format-convert, shadcn-svelte, and animate-svg. Two SessionStart modes with stop phrases and kill-switches, two PostToolUse image validators.",
+    "author": {
+        "name": "Raj Nandan Sharma",
+        "url": "https://rajnandan.com",
+        "email": "rajnandan1@gmail.com"
+    },
+    "homepage": "https://github.com/rajnandan1/such-skills",
+    "repository": "https://github.com/rajnandan1/such-skills",
+    "license": "MIT",
+    "keywords": [
+        "skills",
+        "unix",
+        "writing",
+        "slop",
+        "images",
+        "svg-animation",
+        "svelte",
+        "always-on",
+        "hooks"
+    ]
+}

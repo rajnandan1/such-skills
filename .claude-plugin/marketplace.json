@@ -1,7 +1,7 @@
 {
     "name": "such-skills",
-    "version": "1.5.0",
-    "description": "A collection of useful Claude Code skills and plugins built by Raj Nandan Sharma.",
+    "version": "2.0.0",
+    "description": "A collection of useful Claude Code skills built by Raj Nandan Sharma, shipped as one plugin.",
     "owner": {
         "name": "Raj Nandan Sharma",
         "url": "https://rajnandan.com",
@@ -9,34 +9,9 @@
     },
     "plugins": [
         {
-            "name": "image-manipulation",
-            "description": "Image manipulation tools: PNG-to-SVG vector conversion, platform-aware image resizing for 60+ presets, and lossless image format conversion (PNG, JPG, WebP, TIFF, BMP, GIF, HEIC, AVIF).",
-            "source": "./image-manipulation",
-            "category": "utilities"
-        },
-        {
-            "name": "svelte-coding",
-            "description": "Svelte development tools: shadcn-svelte component detection and documentation for building accessible UIs in SvelteKit projects.",
-            "source": "./svelte-coding",
-            "category": "frameworks"
-        },
-        {
-            "name": "svg-animations",
-            "description": "Hand-crafted, dependency-free SVG animation: self-drawing paths, loading spinners, morphing shapes, motion paths, animated gradients, and complex layered scenes with particles and parallax — with the right technique (CSS vs SMIL) chosen for where the SVG will live.",
-            "source": "./svg-animations",
-            "category": "design"
-        },
-        {
-            "name": "no-slop",
-            "description": "Remove AI slop from prose: edit drafts into sharper, more human writing while preserving the writer's voice, detect and name AI patterns in a text without rewriting it, or draft new prose with no AI tells — 30+ patterns caught, from binary contrasts and colon reveals to false agency and fake-profound kickers. Ships an always-on SessionStart hook that applies the rules to every session with zero setup.",
-            "source": "./no-slop",
-            "category": "writing"
-        },
-        {
-            "name": "kenthompson",
-            "description": "Unix-school code shape, always on: throw away and re-partition, collapse translating layers, build bottom-up, shrink interfaces, brute force first, plain bytes at the seams. Six tripwires that fire on recognizable mid-coding moments, each citing the primary source it came from. Ships an always-on SessionStart hook with zero setup.",
-            "source": "./kenthompson",
-            "category": "coding"
+            "name": "rajnandan1",
+            "description": "Raj's skills, one plugin: kenthompson (Unix-school code shape, always on), remove-slop (AI-tell-free prose, always on), image-resize, png-to-svg, format-convert, shadcn-svelte, and animate-svg. Two SessionStart modes with stop phrases and kill-switches, two PostToolUse image validators.",
+            "source": "./"
         }
     ]
 }

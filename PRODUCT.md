@@ -14,7 +14,7 @@ Claude Code users, mostly working developers, who land here from GitHub, a READM
 
 ## Product Purpose
 
-The marketing surface for the such-skills Claude Code plugin marketplace: four plugins and six skills built and used daily by one person. Success is a copied install command and a starred repo.
+The marketing surface for the such-skills Claude Code plugin marketplace: one plugin, seven skills, built and used daily by one person. Success is a copied install command and a starred repo.
 
 ## Positioning
 

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ken Thompson"
+  short_description: "Unix-school code shape, always on"
+policy:
+  allow_implicit_invocation: false

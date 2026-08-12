@@ -1,0 +1,5 @@
+interface:
+  display_name: "Remove Slop"
+  short_description: "Slop-free prose: edit, detect, or draft"
+policy:
+  allow_implicit_invocation: false
