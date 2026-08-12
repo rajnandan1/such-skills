@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# SessionStart hook: injects the ss-remove-slop ruleset into every session so
+# SessionStart hook: injects the remove-slop ruleset into every session so
 # all prose Claude writes is slop-free without the user doing anything.
 # Opt out by creating $CLAUDE_CONFIG_DIR/.no-slop-off (default ~/.claude).
 # Never blocks session start: any failure exits 0.
@@ -17,7 +17,7 @@ off_path="$claude_dir/.no-slop-off"
 # $0 is the absolute script path substituted into hooks.json by Claude Code,
 # so resolve SKILL.md relative to it instead of trusting an exported env var.
 script_dir=$(dirname -- "$0")
-skill_path="$script_dir/../skills/ss-remove-slop/SKILL.md"
+skill_path="$script_dir/../skills/remove-slop/SKILL.md"
 [ -f "$skill_path" ] || exit 0
 
 # Strip a leading YAML frontmatter block (--- ... --- at the very top of file).

@@ -7,4 +7,4 @@
 
 ## 1.0.0
 
-- Initial release with the `ss-shadcn-svelte` skill: SvelteKit + shadcn-svelte project detection and component documentation guidance.
+- Initial release with the `shadcn-svelte` skill: SvelteKit + shadcn-svelte project detection and component documentation guidance.

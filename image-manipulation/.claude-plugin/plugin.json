@@ -1,6 +1,6 @@
 {
     "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-    "name": "ss-image-manipulation",
+    "name": "image-manipulation",
     "version": "1.2.0",
     "description": "Image manipulation tools: PNG-to-SVG vector conversion, platform-aware image resizing for 60+ social media, app store, and web presets, and lossless image format conversion between PNG, JPG, WebP, TIFF, BMP, GIF, HEIC, and AVIF.",
     "author": {

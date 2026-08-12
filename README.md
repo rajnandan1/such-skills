@@ -7,10 +7,10 @@
 ### Quick install (npx)
 
 ```bash
-npx skills add rajnandan1/such-skills/ss-image-manipulation
-npx skills add rajnandan1/such-skills/ss-svelte-coding
-npx skills add rajnandan1/such-skills/ss-svg-animations
-npx skills add rajnandan1/such-skills/ss-no-slop
+npx skills add rajnandan1/such-skills/image-manipulation
+npx skills add rajnandan1/such-skills/svelte-coding
+npx skills add rajnandan1/such-skills/svg-animations
+npx skills add rajnandan1/such-skills/no-slop
 ```
 
 ### Claude Code (CLI)
@@ -20,32 +20,32 @@ npx skills add rajnandan1/such-skills/ss-no-slop
 claude plugin marketplace add rajnandan1/such-skills
 
 # Step 2: Install plugins
-claude plugin install ss-image-manipulation@such-skills
-claude plugin install ss-svelte-coding@such-skills
-claude plugin install ss-svg-animations@such-skills
-claude plugin install ss-no-slop@such-skills
+claude plugin install image-manipulation@such-skills
+claude plugin install svelte-coding@such-skills
+claude plugin install svg-animations@such-skills
+claude plugin install no-slop@such-skills
 ```
 
 ## Update to latest version
 
 ```bash
 claude plugin marketplace update such-skills
-claude plugin update ss-image-manipulation@such-skills
-claude plugin update ss-svelte-coding@such-skills
-claude plugin update ss-svg-animations@such-skills
-claude plugin update ss-no-slop@such-skills
+claude plugin update image-manipulation@such-skills
+claude plugin update svelte-coding@such-skills
+claude plugin update svg-animations@such-skills
+claude plugin update no-slop@such-skills
 ```
 
 ## Plugins
 
 | Plugin                                        | Skills | Description                                                                                   |
 | --------------------------------------------- | ------ | --------------------------------------------------------------------------------------------- |
-| [**ss-image-manipulation**](image-manipulation/) | `ss-png-to-svg`, `ss-image-resize`, `ss-format-convert` | PNG-to-SVG conversion, platform-aware image resizing (60+ presets), lossless format conversion (PNG, JPG, WebP, TIFF, BMP, GIF, HEIC, AVIF), plus PostToolUse hooks that validate every resize and conversion |
-| [**ss-svelte-coding**](svelte-coding/) | `ss-shadcn-svelte` | shadcn-svelte component detection and documentation for building accessible UIs in SvelteKit projects |
-| [**ss-svg-animations**](svg-animations/) | `ss-animate-svg` | Hand-crafted, dependency-free SVG animation — self-drawing paths, spinners, morphing, motion paths, complex layered scenes with particles and parallax — with the right technique (CSS vs SMIL) for where the SVG will live |
-| [**ss-no-slop**](no-slop/) | `ss-remove-slop` | Remove AI slop from prose — voice-preserving draft editing, detect-without-rewriting audits, and zero-tolerance fresh drafting, catching 30+ patterns from binary contrasts and colon reveals to false agency and fake-profound kickers — plus an always-on SessionStart hook that applies the rules to every session automatically |
+| [**image-manipulation**](image-manipulation/) | `png-to-svg`, `image-resize`, `format-convert` | PNG-to-SVG conversion, platform-aware image resizing (60+ presets), lossless format conversion (PNG, JPG, WebP, TIFF, BMP, GIF, HEIC, AVIF), plus PostToolUse hooks that validate every resize and conversion |
+| [**svelte-coding**](svelte-coding/) | `shadcn-svelte` | shadcn-svelte component detection and documentation for building accessible UIs in SvelteKit projects |
+| [**svg-animations**](svg-animations/) | `animate-svg` | Hand-crafted, dependency-free SVG animation — self-drawing paths, spinners, morphing, motion paths, complex layered scenes with particles and parallax — with the right technique (CSS vs SMIL) for where the SVG will live |
+| [**no-slop**](no-slop/) | `remove-slop` | Remove AI slop from prose — voice-preserving draft editing, detect-without-rewriting audits, and zero-tolerance fresh drafting, catching 30+ patterns from binary contrasts and colon reveals to false agency and fake-profound kickers — plus an always-on SessionStart hook that applies the rules to every session automatically |
 
-Once installed, Claude invokes the skills automatically when relevant, or you can call one directly, e.g. `/ss-image-manipulation:ss-image-resize`. Each plugin's README documents its skills, options, and example prompts; changes are tracked in each plugin's `CHANGELOG.md`.
+Once installed, Claude invokes the skills automatically when relevant, or you can call one directly, e.g. `/image-manipulation:image-resize`. Each plugin's README documents its skills, options, and example prompts; changes are tracked in each plugin's `CHANGELOG.md`.
 
 ## Repository structure
 
@@ -53,19 +53,19 @@ Once installed, Claude invokes the skills automatically when relevant, or you ca
 such-skills/
 ├── .claude-plugin/
 │   └── marketplace.json        # Marketplace catalog
-├── image-manipulation/         # ss-image-manipulation plugin
+├── image-manipulation/         # image-manipulation plugin
 │   ├── .claude-plugin/plugin.json
-│   ├── skills/                 # ss-png-to-svg, ss-image-resize, ss-format-convert
+│   ├── skills/                 # png-to-svg, image-resize, format-convert
 │   └── hooks/                  # Output-validation hooks
-├── svelte-coding/              # ss-svelte-coding plugin
+├── svelte-coding/              # svelte-coding plugin
 │   ├── .claude-plugin/plugin.json
-│   └── skills/                 # ss-shadcn-svelte
-├── svg-animations/             # ss-svg-animations plugin
+│   └── skills/                 # shadcn-svelte
+├── svg-animations/             # svg-animations plugin
 │   ├── .claude-plugin/plugin.json
-│   └── skills/                 # ss-animate-svg (+ bundled references)
-└── no-slop/                    # ss-no-slop plugin
+│   └── skills/                 # animate-svg (+ bundled references)
+└── no-slop/                    # no-slop plugin
     ├── .claude-plugin/plugin.json
-    ├── skills/                 # ss-remove-slop (+ bundled references)
+    ├── skills/                 # remove-slop (+ bundled references)
     └── hooks/                  # Always-on SessionStart injection
 ```
 

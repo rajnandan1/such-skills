@@ -1,5 +1,5 @@
 ---
-name: ss-animate-svg
+name: animate-svg
 description: >
   Create hand-crafted, dependency-free animated SVGs: self-drawing paths and signatures, loading
   spinners, morphing shapes, motion along a path, animated gradients, waves, pulses, and animated

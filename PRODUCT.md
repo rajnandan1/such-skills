@@ -40,7 +40,7 @@ The 2026 AI dev-tool landing page: near-black void, radial glows, grain overlay,
 - Color is the brand: one committed orange carries the page; ink does the talking.
 - The command is the hero: the install line outranks any headline.
 - Structure over decoration: skills live inside their plugin, tables and bands over card grids.
-- Practice what ss-no-slop preaches: copy passes the plugin's own catalog.
+- Practice what no-slop preaches: copy passes the plugin's own catalog.
 - One loud entrance, then restraint: motion on load, calm on scroll.
 
 ## Accessibility & Inclusion

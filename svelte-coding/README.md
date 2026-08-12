@@ -7,19 +7,19 @@
 ### Quick install (npx)
 
 ```bash
-npx skills add rajnandan1/such-skills/ss-svelte-coding
+npx skills add rajnandan1/such-skills/svelte-coding
 ```
 
 ### Claude Code (CLI)
 
 ```bash
 claude plugin marketplace add rajnandan1/such-skills
-claude plugin install ss-svelte-coding@such-skills
+claude plugin install svelte-coding@such-skills
 ```
 
 ## Skills
 
-### ss-shadcn-svelte
+### shadcn-svelte
 
 Detects whether your project is a SvelteKit app with shadcn-svelte installed, lists installed components, and provides access to full component documentation so the assistant uses the right components for the job.
 
@@ -36,7 +36,7 @@ In a Claude Code session just ask naturally (see [Examples](#examples)) — the 
 
 ```bash
 # Detect project setup and list installed components
-bash skills/ss-shadcn-svelte/scripts/detect.sh .
+bash skills/shadcn-svelte/scripts/detect.sh .
 ```
 
 **Available components:**

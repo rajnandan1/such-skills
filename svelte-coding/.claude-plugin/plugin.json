@@ -1,6 +1,6 @@
 {
     "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-    "name": "ss-svelte-coding",
+    "name": "svelte-coding",
     "version": "1.1.0",
     "description": "Svelte development tools: shadcn-svelte component detection and documentation for building accessible, beautiful UIs in SvelteKit projects.",
     "author": {

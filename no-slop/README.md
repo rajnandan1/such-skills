@@ -7,19 +7,19 @@
 ### Quick install (npx)
 
 ```bash
-npx skills add rajnandan1/such-skills/ss-no-slop
+npx skills add rajnandan1/such-skills/no-slop
 ```
 
 ### Claude Code (CLI)
 
 ```bash
 claude plugin marketplace add rajnandan1/such-skills
-claude plugin install ss-no-slop@such-skills
+claude plugin install no-slop@such-skills
 ```
 
 ## Skills
 
-### ss-remove-slop
+### remove-slop
 
 One skill, three jobs:
 
