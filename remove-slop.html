@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>remove-slop — Such Skills</title>
-<meta name="description" content="Remove AI slop from prose, always on: voice-preserving edits, detect-without-rewriting audits, zero-tolerance drafting. 30+ patterns caught. Part of the rajnandan1 Claude Code plugin." />
+<meta name="description" content="Slop-free prose, always on: ten tripwires that fire on recognizable mid-writing moments, each grounded by a before-and-after pair. Part of the rajnandan1 Claude Code plugin." />
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -38,7 +38,7 @@ such-skills
 <section class="sp sp-hero" aria-labelledby="skill-title">
 <p class="sp-crumb in in-1"><a href="/">such-skills</a><span class="sep" aria-hidden="true">/</span>rajnandan1<span class="sep" aria-hidden="true">/</span>remove-slop</p>
 <h1 id="skill-title" class="in in-1">remove-slop</h1>
-<p class="hero-sub in in-2">Slop-free prose, always on. Edit drafts without flattening the writer's voice, name the slop in a text without rewriting it, or draft new prose with no AI tells.</p>
+<p class="hero-sub in in-2">Slop-free prose, always on. Ten tripwires fire on recognizable mid-writing moments; each is grounded by a one-line before-and-after pair.</p>
 <div class="term hero-term in in-3">
 <div class="cmd" role="button" tabindex="0" aria-label="Copy: /rajnandan1:remove-slop">
 <span class="prompt" aria-hidden="true">&gt;</span>
@@ -46,62 +46,39 @@ such-skills
 <span class="copy-hint" aria-hidden="true">copy</span>
 </div>
 </div>
-<p class="hero-note in in-4">Always on after install; the Draft rules govern everything Claude writes. The command runs an explicit edit or audit.</p>
+<p class="hero-note in in-4">Always on after install; the tripwires govern everything Claude writes. The command runs an explicit edit or audit.</p>
 </section>
 
-<section class="sp" aria-labelledby="jobs-title">
-<h2 id="jobs-title">One skill, three jobs</h2>
-<ul class="skill-list skill-list-page">
-<li>
-<code>Edit</code>
-<span>The default when you share a draft. Makes the minimum effective edit: fixes slop, errors, and unclear passages while preserving your vocabulary, cadence, edge, and structure. Returns the draft plus a What changed section.</span>
-</li>
-<li>
-<code>Detect</code>
-<span>Audits without rewriting. Names each pattern found, quotes the line, gives the fix in a few words. Evidence you can check, not a guess about AI authorship.</span>
-</li>
-<li>
-<code>Draft</code>
-<span>Zero tolerance when Claude writes fresh prose: no adverbs, no em dashes, no filler, no formulaic structures.</span>
-</li>
-</ul>
-</section>
-
-<section class="sp" aria-labelledby="catalog-title">
-<h2 id="catalog-title">What it catches</h2>
-<p class="section-sub">Thirty-plus patterns. The twenty most common, with what they smell like:</p>
+<section class="sp" aria-labelledby="tripwires-title">
+<h2 id="tripwires-title">The ten tripwires</h2>
+<p class="section-sub">A tripwire names a moment that occurs mid-writing and the reflex it fires. Claude watches for the moments in every piece of prose it writes or edits.</p>
 <div class="table-scroll">
 <table class="sp-table">
-<thead><tr><th scope="col">Pattern</th><th scope="col">Smells like</th></tr></thead>
+<thead><tr><th scope="col">The moment</th><th scope="col">The reflex</th></tr></thead>
 <tbody>
-<tr><td>Binary contrasts</td><td>&ldquo;It's not X. It's Y.&rdquo;</td></tr>
-<tr><td>Throat-clearing openers</td><td>&ldquo;Here's the thing...&rdquo;</td></tr>
-<tr><td>Faux-insight setups</td><td>&ldquo;What nobody tells you...&rdquo;</td></tr>
-<tr><td>Colon reveals</td><td>&ldquo;The best part: it learns.&rdquo;</td></tr>
-<tr><td>Superficial analysis</td><td>&ldquo;...highlighting the team's commitment&rdquo;</td></tr>
-<tr><td>Importance puffery</td><td>&ldquo;marks a pivotal moment&rdquo;</td></tr>
-<tr><td>Weasel attribution</td><td>&ldquo;experts agree,&rdquo; &ldquo;studies show&rdquo;</td></tr>
-<tr><td>Fake-strong verbs</td><td>&ldquo;serves as a centralized hub&rdquo;</td></tr>
-<tr><td>False agency</td><td>&ldquo;the decision emerges,&rdquo; &ldquo;the culture shifts&rdquo;</td></tr>
-<tr><td>Narrator-from-a-distance</td><td>&ldquo;Nobody designed this.&rdquo;</td></tr>
-<tr><td>Synonym cycling</td><td>the agent, then the assistant, then the tool</td></tr>
-<tr><td>Negative listing</td><td>&ldquo;Not a X. Not a Y. A Z.&rdquo;</td></tr>
-<tr><td>Dramatic fragmentation</td><td>&ldquo;That's it. That's the whole thing.&rdquo;</td></tr>
-<tr><td>Rhetorical setups</td><td>&ldquo;What if I told you...&rdquo;</td></tr>
-<tr><td>Fake-profound kickers</td><td>the mic-drop closing metaphor</td></tr>
-<tr><td>Summary-recap endings</td><td>&ldquo;In conclusion...&rdquo;</td></tr>
-<tr><td>Vague declaratives</td><td>&ldquo;The implications are significant.&rdquo;</td></tr>
-<tr><td>Business jargon</td><td>&ldquo;lean into,&rdquo; &ldquo;double down,&rdquo; &ldquo;deep dive&rdquo;</td></tr>
-<tr><td>Rhythm slop</td><td>metronomic sentences, em-dash clusters, staccato fragments</td></tr>
-<tr><td>Formatting slop</td><td>emoji headings, decorative bold, bullets-as-prose</td></tr>
+<tr><td>The opener clears its throat</td><td>Delete the announcement and state the point. <span class="sp-src">&ldquo;Here's the thing: building products is hard.&rdquo; &rarr; &ldquo;Building products is hard.&rdquo;</span></td></tr>
+<tr><td>The sentence stages a reveal</td><td>State the point directly and drop the staging. <span class="sp-src">&ldquo;The question isn't the model. It's the eval.&rdquo; &rarr; &ldquo;The eval matters more than the model.&rdquo;</span></td></tr>
+<tr><td>An abstraction sits where a specific fits</td><td>Replace with the name, number, date, or mechanism. <span class="sp-src">&ldquo;significantly improves productivity&rdquo; &rarr; &ldquo;cut review time from 30 minutes to 8&rdquo;</span></td></tr>
+<tr><td>A thing does a human's verb</td><td>Name the actor; when none fits, use &ldquo;you&rdquo;. <span class="sp-src">&ldquo;the culture shifts&rdquo; &rarr; &ldquo;writers stop shipping slop&rdquo;</span></td></tr>
+<tr><td>The prose falls into a beat</td><td>Break the pattern: two items, one long sentence, a flat ending. <span class="sp-src">&ldquo;Speed. Quality. Cost. That's it.&rdquo; &rarr; &ldquo;Speed, quality, cost: pick two.&rdquo;</span></td></tr>
+<tr><td>A synonym rotates in</td><td>Repeat the clear word. <span class="sp-src">the agent, then the assistant, then the tool &rarr; the agent, every time</span></td></tr>
+<tr><td>A filler word pads the sentence</td><td>Cut it; the sentence stands without it. <span class="sp-src">&ldquo;leveraged a robust, cutting-edge pipeline&rdquo; &rarr; &ldquo;used a pipeline&rdquo;</span></td></tr>
+<tr><td>Formatting does the emphasis</td><td>Strip the decoration; format follows content. <span class="sp-src">&ldquo;<strong>Key takeaway:</strong> the cache is a <em>game changer</em>&rdquo; &rarr; &ldquo;The cache halved load times.&rdquo;</span></td></tr>
+<tr><td>A line auditions for the pull-quote</td><td>State the plain fact or delete the line. <span class="sp-src">&ldquo;marks a pivotal moment&rdquo; &rarr; &ldquo;is the company's first paid product&rdquo;</span></td></tr>
+<tr><td>The ending re-reads the piece</td><td>Delete it; end on the last concrete point or next action. <span class="sp-src">&ldquo;In conclusion, efficiency matters.&rdquo; &rarr; deleted; the piece ends on its last concrete line</span></td></tr>
 </tbody>
 </table>
 </div>
 </section>
 
+<section class="sp" aria-labelledby="blast-title">
+<h2 id="blast-title">Blast radius</h2>
+<p class="sp-prose">A fired tripwire sizes its fix by whose prose it fired in. Claude's own prose gets fixed before it ships, zero tolerance. Your draft gets the minimum effective edit, and your voice wins: a flagged word stays when it carries your real uncertainty, emphasis, humor, or spoken rhythm. An audit names the fired tripwire, quotes the line, and gives the fix in a few words; it never rewrites, never scores, and never guesses whether AI wrote the text.</p>
+</section>
+
 <section class="sp" aria-labelledby="mode-title">
 <h2 id="mode-title">Always-on mode</h2>
-<p class="section-sub">A SessionStart hook injects the catalog into every session. It scopes itself: Draft rules apply to prose Claude writes; Edit and Detect wait for you to share a draft.</p>
+<p class="section-sub">A SessionStart hook injects the ruleset into every session. Zero setup, and three ways out.</p>
 <ul class="skill-list skill-list-page">
 <li>
 <code>stop slop mode</code>
@@ -132,7 +109,7 @@ such-skills
 
 <section class="sp" aria-labelledby="credits-title">
 <h2 id="credits-title">Credits</h2>
-<p class="sp-prose">Merges two MIT-licensed skills: <a href="https://github.com/petergyang/no-ai-slop" target="_blank" rel="noopener noreferrer">no-ai-slop</a> by Peter Yang (the voice-preserving editor and self-eval) and <a href="https://github.com/hvpandya/stop-slop" target="_blank" rel="noopener noreferrer">stop-slop</a> by Hardik Pandya (the phrase and structure catalogs).</p>
+<p class="sp-prose">Distills two MIT-licensed skills into the ten tripwires: <a href="https://github.com/petergyang/no-ai-slop" target="_blank" rel="noopener noreferrer">no-ai-slop</a> by Peter Yang (the voice-preserving editor) and <a href="https://github.com/hvpandya/stop-slop" target="_blank" rel="noopener noreferrer">stop-slop</a> by Hardik Pandya (the phrase and structure catalogs).</p>
 </section>
 
 <section class="sp" aria-labelledby="install-title">
